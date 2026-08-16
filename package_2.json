@@ -1,0 +1,12 @@
+{
+  "name": "resellai",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "main": "resellai-server-v3.mjs",
+  "scripts": {
+    "start": "node resellai-server-v3.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {}
+}
